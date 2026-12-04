@@ -479,6 +479,11 @@ footer {
 .copy {
     font-size: 14px;
     color: #999;
+
+}
+.contactinfo :nth-child(1) a{
+    text-decoration: none;
+    
 }
 
 /* ---------- MOBILE ---------- */
